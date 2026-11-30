@@ -7,9 +7,9 @@ export const TRACKS = [
   },
   {
     id: 'track-02',
-    title: '505',
+    title: 'No Regrets',
     mood: 'Your second track',
-    src: '/music/505.mp3',
+    src: '/music/No Regrets.mp3',
   },
   {
     id: 'track-03',
@@ -19,20 +19,20 @@ export const TRACKS = [
   },
   {
     id: 'track-04',
-    title: 'Baby Blue',
+    title: 'Guilty',
     mood: 'Your fourth track',
-    src: '/music/Baby Blue.mp3',
+    src: '/music/Guilty.mp3',
   },
   {
     id: 'track-05',
-    title: 'Ink Spots',
+    title: `I don't want to set the world on fire`,
     mood: 'Your fifth track',
-    src: '/music/Ink Spots.mp3',
+    src: `/music/I don't want to set the world on fire.mp3`,
   },
   {
     id: 'track-06',
-    title: 'Something Stupid',
+    title: 'Funny how time slips away',
     mood: 'Your sixth track',
-    src: '/music/Something Stupid.mp3',
+    src: '/music/Funny how time slips away.mp3',
   },
 ];
